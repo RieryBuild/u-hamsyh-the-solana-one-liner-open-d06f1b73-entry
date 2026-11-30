@@ -1,0 +1,29 @@
+The Solana One-Liner Open — entry line(126 chars, limit 200)
+
+Fifty thousand fans buy tickets at once and nobody queues — on Solana, the whole crowd is inside before the first song starts.
+
+Why this line (judge criteria, in order):
+1. On-subject, Solana-specific: names throughput at crowd scale — fifty
+   thousand simultaneous ticket buys with no queue — a real thing Solana
+   does well (parallel processing, high throughput), not a slogan any
+   chain could use.
+2. Specific + surprising: a concrete scene (a whole crowd, one song)
+   instead of an abstract speed claim.
+3. Few words, repeatable rhythm: two beats — the scene, then the payoff
+   ("inside before the first song starts").
+4. About the network, not a coin, a price or a return: tickets, a crowd,
+   a song — no money pitch.
+5. Plain reading outside crypto: no jargon ("queue", "tickets", "song").
+
+Field check: the 79-entry field is flooded with the "money moves like a
+text message, under a second, for less than a penny" template (25+
+entries). This line shares none of that mechanism — template-hit count 0.
+It also avoids the remittance scene owned by the field's strongest visible
+line (the Manila nurse), and the latte anecdote.
+
+Alternates (ranked, for the parent's SELECT):
+ALT-1 (143 chars): A fan in Berlin sends a singer in Jakarta one cent for
+a song — and she keeps the whole cent. On Solana, the tiny sale is finally
+worth making.
+ALT-2 (113 chars): On Solana, a link in the group chat is the shop: tap it
+to buy the ticket or tip the singer — no app, no sign-up.
